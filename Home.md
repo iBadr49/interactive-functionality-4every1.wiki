@@ -4,10 +4,10 @@
 
 🔍 [Anaylse](https://github.com/iBadr49/the-web-is-for-everyone-interactive-functionality/wiki/2.-Analyse) 
 
-📝 [Ontwerpen]() 
+📝 [Ontwerpen](https://github.com/iBadr49/the-web-is-for-everyone-interactive-functionality/wiki/3.-Ontwerpen) 
 
-🔨 [Bouwen]() 
+🔨 [Bouwen](https://github.com/iBadr49/the-web-is-for-everyone-interactive-functionality/wiki/4.-Bouwen) 
 
-🌐 [Integreren]()
+🌐 [Integreren](https://github.com/iBadr49/the-web-is-for-everyone-interactive-functionality/wiki/5.-Integreren)
 
-💻 [Testen]() 
+💻 [Testen](https://github.com/iBadr49/the-web-is-for-everyone-interactive-functionality/wiki/6.-Testen) 
